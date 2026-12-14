@@ -21,7 +21,7 @@ library(plotly)
 rm(list = ls())
 
 # Cargando los datos
-dir_file <- file.choose()
+dir_file <- "Data_Extract_from_IDM_AEM2022.xlsx"
 data_1 <- read_excel(dir_file, sheet = "Data", col_types = c("text","text","text","text","numeric","numeric","numeric","numeric","numeric","numeric","numeric","numeric","numeric","numeric","numeric","numeric","numeric","numeric","numeric"))
 str(data_1)
 
